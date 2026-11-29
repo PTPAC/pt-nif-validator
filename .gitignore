@@ -1,0 +1,4 @@
+```gitignore
+/vendor/
+.DS_Store
+Thumbs.db
